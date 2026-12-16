@@ -19590,5 +19590,89 @@
       "round": 37,
       "updated_utc": "2026-12-16T12:30:53+00:00"
     }
+  },
+  {
+    "timestamp_utc": "2026-12-16T21:49:08+00:00",
+    "processed_pages": [
+      {
+        "section": "festivals",
+        "page": 9,
+        "url": "https://www.goandance.com/en/events",
+        "cards": 17,
+        "advertised_last_page": 18
+      },
+      {
+        "section": "festivals",
+        "page": 10,
+        "url": "https://www.goandance.com/en/events",
+        "cards": 17,
+        "advertised_last_page": 18
+      },
+      {
+        "section": "festivals",
+        "page": 11,
+        "url": "https://www.goandance.com/en/events",
+        "cards": 17,
+        "advertised_last_page": 18
+      },
+      {
+        "section": "festivals",
+        "page": 12,
+        "url": "https://www.goandance.com/en/events",
+        "cards": 17,
+        "advertised_last_page": 18
+      },
+      {
+        "section": "festivals",
+        "page": 13,
+        "url": "https://www.goandance.com/en/events",
+        "cards": 17,
+        "advertised_last_page": 18
+      },
+      {
+        "section": "festivals",
+        "page": 14,
+        "url": "https://www.goandance.com/en/events",
+        "cards": 17,
+        "advertised_last_page": 18
+      },
+      {
+        "section": "festivals",
+        "page": 15,
+        "url": "https://www.goandance.com/en/events",
+        "cards": 17,
+        "advertised_last_page": 18
+      },
+      {
+        "section": "festivals",
+        "page": 16,
+        "url": "https://www.goandance.com/en/events",
+        "cards": 17,
+        "advertised_last_page": 18
+      },
+      {
+        "section": "festivals",
+        "page": 17,
+        "url": "https://www.goandance.com/en/events",
+        "cards": 17,
+        "advertised_last_page": 18
+      },
+      {
+        "section": "festivals",
+        "page": 18,
+        "url": "https://www.goandance.com/en/events",
+        "cards": 17,
+        "advertised_last_page": 18
+      }
+    ],
+    "new_event_ids": 0,
+    "total_unique_event_ids": 549,
+    "errors": [],
+    "cursor": {
+      "section_index": 1,
+      "page_index": 0,
+      "round": 37,
+      "updated_utc": "2026-12-16T21:49:08+00:00"
+    }
   }
 ]
