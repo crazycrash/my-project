@@ -19758,5 +19758,89 @@
       "round": 37,
       "updated_utc": "2026-12-17T02:31:26+00:00"
     }
+  },
+  {
+    "timestamp_utc": "2026-12-17T10:02:34+00:00",
+    "processed_pages": [
+      {
+        "section": "events",
+        "page": 11,
+        "url": "https://www.goandance.com/en/events?page=10",
+        "cards": 18,
+        "advertised_last_page": 18
+      },
+      {
+        "section": "events",
+        "page": 12,
+        "url": "https://www.goandance.com/en/events?page=11",
+        "cards": 18,
+        "advertised_last_page": 18
+      },
+      {
+        "section": "events",
+        "page": 13,
+        "url": "https://www.goandance.com/en/events?page=12",
+        "cards": 18,
+        "advertised_last_page": 18
+      },
+      {
+        "section": "events",
+        "page": 14,
+        "url": "https://www.goandance.com/en/events?page=13",
+        "cards": 18,
+        "advertised_last_page": 18
+      },
+      {
+        "section": "events",
+        "page": 15,
+        "url": "https://www.goandance.com/en/events?page=14",
+        "cards": 18,
+        "advertised_last_page": 18
+      },
+      {
+        "section": "events",
+        "page": 16,
+        "url": "https://www.goandance.com/en/events?page=15",
+        "cards": 18,
+        "advertised_last_page": 18
+      },
+      {
+        "section": "events",
+        "page": 17,
+        "url": "https://www.goandance.com/en/events?page=16",
+        "cards": 18,
+        "advertised_last_page": 18
+      },
+      {
+        "section": "events",
+        "page": 18,
+        "url": "https://www.goandance.com/en/events?page=17",
+        "cards": 5,
+        "advertised_last_page": 18
+      },
+      {
+        "section": "concerts",
+        "page": 1,
+        "url": "https://www.goandance.com/en/events?types=concert",
+        "cards": 2,
+        "advertised_last_page": 1
+      },
+      {
+        "section": "parties",
+        "page": 1,
+        "url": "https://www.goandance.com/en/events?types=party",
+        "cards": 17,
+        "advertised_last_page": 2
+      }
+    ],
+    "new_event_ids": 4,
+    "total_unique_event_ids": 553,
+    "errors": [],
+    "cursor": {
+      "section_index": 3,
+      "page_index": 1,
+      "round": 37,
+      "updated_utc": "2026-12-17T10:02:34+00:00"
+    }
   }
 ]
